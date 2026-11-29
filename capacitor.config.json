@@ -1,0 +1,6 @@
+{
+  "appId": "com.dukaanlink.app",
+  "appName": "DukaanLink",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
